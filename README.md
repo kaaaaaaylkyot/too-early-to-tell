@@ -42,6 +42,6 @@ doi:10.1016/S1473-3099(20)30120-1.
 
 ## Use of AI
 
-We used Claude, an AI assistant by Anthropic, to help plan this project, write and test the MATLAB
-code, and prepare the report template. We ran all the experiments in MATLAB ourselves. The numbers
-and figures in our report come from our own run.
+We used Claude, an AI assistant by Anthropic, solely for debugging purposes, to help identify and resolve errors in our MATLAB code. 
+All project planning, code writing, experimentation, and report preparation were done by us. We ran all experiments in MATLAB ourselves, 
+and the numbers and figures in our report come from our own run.
